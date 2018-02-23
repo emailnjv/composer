@@ -47,7 +47,6 @@ jspm_packages
 *.swp
 
 # vscode folder
-.vscode
 
 #Broken link report
 packages/composer-website/linkresults.txt
@@ -63,3 +62,4 @@ packages/composer-runtime-hlfv1/vendor/gopkg.in/sourcemap.v1/
 packages/composer-playground/e2e/downloads/
 
 package-lock.json
+config.bat
