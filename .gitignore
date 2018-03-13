@@ -47,7 +47,6 @@ jspm_packages
 *.swp
 
 # vscode folder
-.vscode
 
 #Broken link report
 packages/composer-website/linkresults.txt
@@ -66,3 +65,4 @@ packages/composer-website/installers/hlfv*/fabric-dev-servers/
 packages/composer-playground/e2e/downloads/
 
 package-lock.json
+config.bat

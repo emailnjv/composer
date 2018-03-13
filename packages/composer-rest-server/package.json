@@ -11,7 +11,7 @@
     "composer-rest-server": "cli.js"
   },
   "scripts": {
-    "start": "node .",
+    "start": "node init && node .",
     "pretest": "npm run licchk",
     "licchk": "license-check",
     "postlicchk": "npm run doc",
