@@ -18,7 +18,7 @@
     "postdoc": "npm run lint",
     "lint": "eslint .",
     "test": "nyc mocha test",
-    "start": "node start.js"
+    "start": "node init && node start.js"
   },
   "repository": {
     "type": "git",
@@ -66,7 +66,7 @@
       "prepend": "/*",
       "append": " */",
       "eachLine": {
-          "prepend": " * "
+        "prepend": " * "
       }
     },
     "license_formats": {
@@ -74,12 +74,12 @@
         "prepend": "/*",
         "append": " */",
         "eachLine": {
-            "prepend": " * "
+          "prepend": " * "
         }
       },
       "editorconfig": {
         "eachLine": {
-            "prepend": "# "
+          "prepend": "# "
         }
       },
       "md": {
