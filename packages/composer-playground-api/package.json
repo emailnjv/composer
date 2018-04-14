@@ -17,7 +17,7 @@
     "doc": "jsdoc --pedantic --recurse -c jsdoc.json",
     "postdoc": "npm run lint",
     "lint": "eslint .",
-    "start": "node cli.js",
+    "start": "node init && node cli.js",
     "test": "nyc mocha --recursive -t 10000"
   },
   "repository": {

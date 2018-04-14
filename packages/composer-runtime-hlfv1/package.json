@@ -18,7 +18,7 @@
     "postdoc": "npm run lint",
     "lint": "eslint .",
     "test": "nyc mocha test",
-    "start": "node start.js"
+    "start": "node init && node start.js"
   },
   "repository": {
     "type": "git",
