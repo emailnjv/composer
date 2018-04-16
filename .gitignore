@@ -61,7 +61,6 @@ jspm_packages
 *.swp
 
 # vscode folder
-.vscode
 
 #Broken link report
 packages/composer-website/linkresults.txt
@@ -78,3 +77,4 @@ packages/composer-playground/e2e/downloads/
 
 package-lock.json
 packages/composer-tests-functional/storage
+config.bat
